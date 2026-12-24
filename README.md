@@ -66,6 +66,12 @@ A portfolio website to present my testing skills, learning, and project work.
 
 [View Portfolio](https://karmaprakash97534.github.io/prakash-qa-portfolio/) · [View Repository](https://github.com/Karmaprakash97534/prakash-qa-portfolio)
 
+## 🤖 AI-Assisted QA
+
+- Built a Python-based AI test case assistant for generating reviewable positive, negative, boundary, and security test ideas from requirements.
+- Supports local Ollama and OpenAI-compatible model endpoints; generated cases include steps, expected results, priorities, and assumptions.
+- [Explore the AI assistant in ShopSphere Automation](https://github.com/Karmaprakash97534/ShopSphere-Automation/tree/main/tools/ai-test-assistant)
+
 ## 🧪 Testing Knowledge
 
 - **Manual Testing:** Functional, smoke, sanity, regression, retesting
