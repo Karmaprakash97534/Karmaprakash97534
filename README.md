@@ -5,7 +5,7 @@
 I am a Computer Science graduate (B.Tech, 2021) focused on building reliable software through **test automation, API validation, and practical full-stack projects**. I enjoy exploring application workflows, identifying defects, writing maintainable tests, and improving product quality.
 
 📍 Hyderabad, Telangana, India  
-🌐 [Portfolio](https://karmaprakash97534.github.io/prakash-qa-portfolio/) · [LinkedIn](https://www.linkedin.com/in/prakash-vishwakarma-b01a891a0) · [Email](mailto:karmaprakash98@gmail.com)
+🌐 [Portfolio](https://karmaprakash97534.github.io/prakash-qa-portfolio/) · [LinkedIn](https://www.linkedin.com/in/karma-prakash-a8b50b2a4/?utm_source=chatgpt.com) · [Email](mailto:karmaprakash98@gmail.com)
 
 ---
 
@@ -98,7 +98,7 @@ A portfolio website to present my testing skills, learning, and project work.
 
 I am open to **entry-level QA Analyst, QA Automation Engineer, and Java Developer opportunities**, internships, and collaborative learning projects.
 
-- [LinkedIn](https://www.linkedin.com/in/prakash-vishwakarma-b01a891a0)
+- [LinkedIn](https://www.linkedin.com/in/karma-prakash-a8b50b2a4/?utm_source=chatgpt.com)
 - [Portfolio](https://karmaprakash97534.github.io/prakash-qa-portfolio/)
 - [GitHub](https://github.com/Karmaprakash97534)
 - [Email](mailto:karmaprakash98@gmail.com)
