@@ -1,81 +1,100 @@
-# Prakash Vishwakarma
+# Hi, I'm Prakash Vishwakarma 👋
 
-**Aspiring Java Full Stack Developer | QA Automation Engineer | AI-Assisted Testing**
+### QA Automation Engineer | Java | Selenium | Playwright | API Testing
 
-Hyderabad, Telangana, India · [Portfolio](https://karmaprakash97534.github.io/prakash-qa-portfolio/) · [LinkedIn](https://www.linkedin.com/in/prakash-vishwakarma-b01a891a0) · [Email](mailto:karmaprakash98@gmail.com)
+I am a Computer Science graduate (B.Tech, 2021) focused on building reliable software through **test automation, API validation, and practical full-stack projects**. I enjoy exploring application workflows, identifying defects, writing maintainable tests, and improving product quality.
+
+📍 Hyderabad, Telangana, India  
+🌐 [Portfolio](https://karmaprakash97534.github.io/prakash-qa-portfolio/) · [LinkedIn](https://www.linkedin.com/in/prakash-vishwakarma-b01a891a0) · [Email](mailto:karmaprakash98@gmail.com)
 
 ---
 
-## Professional Summary
+## 🎯 What I Do
 
-Computer Science graduate (B.Tech, 2021) building practical skills in Java application development and software quality engineering. I work on full-stack web projects and create UI automation tests, with a focus on readable code, reliable test scenarios, debugging, and continuous improvement.
+- Design and execute manual test scenarios, including positive, negative, and edge cases.
+- Build browser automation tests using **Java, Selenium WebDriver, TestNG, and Playwright**.
+- Validate REST APIs and investigate unexpected responses using Postman.
+- Work with Java, SQL, Git, and web application fundamentals.
+- Practice debugging, defect reporting, regression testing, and Agile workflows.
 
-I am currently targeting **entry-level Java Developer, QA Analyst, and QA Automation Engineer opportunities** where I can contribute, learn from experienced teams, and grow through real-world engineering work.
+## 🧰 Tech Stack
 
-## Technical Skills
+**Programming**  
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-| Area | Technologies and Practices |
-|---|---|
-| Programming | Java, JavaScript, SQL |
-| Backend Development | Spring Boot, REST APIs, JDBC, Maven |
-| Frontend Development | React, HTML5, CSS3, JavaScript |
-| Test Automation | Selenium WebDriver, Playwright, TestNG |
-| API & Manual Testing | Postman, functional testing, test-case design, API validation |
-| QA Fundamentals | SDLC, STLC, Agile basics, smoke, sanity, regression, retesting, defect reporting |
-| Tools | Git, GitHub, Jira, Eclipse, IntelliJ IDEA, VS Code |
+**Automation & Testing**  
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![TestNG](https://img.shields.io/badge/TestNG-FF6C37?style=for-the-badge)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-## Selected Projects
+**Development & Tools**  
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-### 1. ShopSphere – UI Test Automation
-**Stack:** Java · Selenium WebDriver · Maven · TestNG  
-A practice automation framework focused on validating e-commerce user journeys and organizing repeatable UI tests.  
-[View source code](https://github.com/Karmaprakash97534/ShopSphere-Automation)
+## 🚀 Featured Projects
+
+### 1. ShopSphere – Selenium Automation
+**Java · Selenium WebDriver · Maven · TestNG**
+
+A hands-on UI automation project for practicing e-commerce user journeys, reusable test structure, and browser validation.
+
+[View Repository](https://github.com/Karmaprakash97534/ShopSphere-Automation)
 
 ### 2. Playwright E-commerce Automation
-**Stack:** Playwright · JavaScript  
-Browser automation practice covering e-commerce workflows and end-to-end testing scenarios.  
-[View source code](https://github.com/Karmaprakash97534/playwright-ecommerce-project)
+**Playwright · JavaScript**
 
-### 3. Karma Store – Full-Stack E-commerce Application
-**Stack:** React · JavaScript · Node.js · Express · MongoDB  
-A full-stack clothing store project with product, authentication, order, review, and coupon-related functionality.  
-[View source code](https://github.com/Karmaprakash97534/karma-store) · [Live application](https://karma-store-x45e.vercel.app)
+Browser automation practice focused on end-to-end e-commerce scenarios.
+
+[View Repository](https://github.com/Karmaprakash97534/playwright-ecommerce-project)
+
+### 3. KARMA STORE – Full-Stack E-commerce
+**React · Node.js · Express · MongoDB**
+
+A full-stack commerce project with product browsing, cart and checkout flows, and order-related functionality. This project demonstrates my application development and debugging practice.
+
+[View Repository](https://github.com/Karmaprakash97534/karma-store) · [Open Storefront](https://karma-store-rkr5.vercel.app/)
 
 ### 4. QA Portfolio
-A portfolio site presenting my software testing skills, training, and project work.  
-[View source code](https://github.com/Karmaprakash97534/prakash-qa-portfolio) · [View portfolio](https://karmaprakash97534.github.io/prakash-qa-portfolio/)
+A portfolio website to present my testing skills, learning, and project work.
 
-### 5. Karma Electrical Lighting
-**Stack:** HTML · CSS · JavaScript  
-An electrical and lighting products website project.  
-[View source code](https://github.com/Karmaprakash97534/karma-electrical-lighting)
+[View Portfolio](https://karmaprakash97534.github.io/prakash-qa-portfolio/) · [View Repository](https://github.com/Karmaprakash97534/prakash-qa-portfolio)
 
-## Testing & Development Practices
+## 🧪 Testing Knowledge
 
-- Translate requirements into positive, negative, and edge-case test scenarios.
-- Validate UI workflows and API responses; report defects with clear reproduction steps.
-- Use locators, waits, assertions, and reusable test structure in browser automation.
-- Build and debug Java and web application features through hands-on projects.
-- Use Git and GitHub to manage source code and project changes.
+- **Manual Testing:** Functional, smoke, sanity, regression, retesting
+- **Test Design:** Positive, negative, boundary, and edge-case scenarios
+- **Automation:** Locators, XPath/CSS, waits, assertions, reusable test methods
+- **API Testing:** HTTP methods, status codes, request/response validation
+- **Process:** SDLC, STLC, Agile basics, bug lifecycle, defect reporting
 
-## Training & Continuous Learning
+## 📚 Currently Learning
 
-- Java Full Stack Development – coursework and project-based practice.
-- Software Testing – Manual Testing and Automation Testing training.
-- Practical learning in Selenium with Java, TestNG, Playwright, and API testing.
-- Currently strengthening Spring Boot, microservices fundamentals, and AI-assisted testing workflows.
+- Advanced Java and Selenium automation framework practices
+- Spring Boot and REST API development
+- DSA fundamentals and problem-solving
+- AWS cloud fundamentals
 
-## Career Interests
+## 📊 GitHub Activity
 
-Java Development · QA Analyst · QA Automation · Software Testing · AI-assisted Developer and Testing Tools
-
-## Connect
-
-- **Portfolio:** https://karmaprakash97534.github.io/prakash-qa-portfolio/
-- **LinkedIn:** https://www.linkedin.com/in/prakash-vishwakarma-b01a891a0
-- **GitHub:** https://github.com/Karmaprakash97534
-- **Email:** karmaprakash98@gmail.com
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Karmaprakash97534&show_icons=true&hide_border=true&rank_icon=github)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Karmaprakash97534&layout=compact&hide_border=true)
 
 ---
 
-*Thank you for visiting my profile. I welcome entry-level opportunities, internships, and collaborative projects in software development and quality engineering.*
+## 🤝 Let's Connect
+
+I am open to **entry-level QA Analyst, QA Automation Engineer, and Java Developer opportunities**, internships, and collaborative learning projects.
+
+- [LinkedIn](https://www.linkedin.com/in/prakash-vishwakarma-b01a891a0)
+- [Portfolio](https://karmaprakash97534.github.io/prakash-qa-portfolio/)
+- [GitHub](https://github.com/Karmaprakash97534)
+- [Email](mailto:karmaprakash98@gmail.com)
+
+*Thanks for visiting my profile!*
