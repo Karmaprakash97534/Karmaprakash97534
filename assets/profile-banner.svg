@@ -1,17 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">Prakash Vishwakarma — QA Automation Portfolio</title>
-  <desc id="desc">Professional dark blue banner highlighting QA automation, Java, Selenium, Playwright and API testing.</desc>
+  <title id="title">Prakash Vishwakarma — Animated QA Automation Banner</title>
+  <desc id="desc">Animated professional banner with moving gradient, glowing orbit rings, flowing accent line and pulsing QA automation label.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101a36"/><stop offset="1" stop-color="#173d63"/></linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#55d6be"/><stop offset="1" stop-color="#70a7ff"/></linearGradient>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101a36"><animate attributeName="stop-color" values="#101a36;#173d63;#14264a;#101a36" dur="12s" repeatCount="indefinite"/></stop>
+      <stop offset="100%" stop-color="#173d63"><animate attributeName="stop-color" values="#173d63;#101a36;#24516d;#173d63" dur="12s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#55d6be"/>
+      <stop offset=".5" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#70a7ff"/>
+      <animate attributeName="x1" values="0;1;0" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;2;1" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
   <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
-  <circle cx="1040" cy="45" r="180" fill="#ffffff" opacity=".04"/>
-  <circle cx="1120" cy="270" r="130" fill="#55d6be" opacity=".08"/>
-  <path d="M0 270 C260 210 390 350 650 260 S1000 190 1200 240" fill="none" stroke="url(#accent)" stroke-width="3" opacity=".7"/>
+  <circle cx="1040" cy="45" r="180" fill="#ffffff" opacity=".035"/>
+  <circle cx="1120" cy="270" r="130" fill="#55d6be" opacity=".07"/>
+  <g fill="none" stroke="#70a7ff" opacity=".32">
+    <circle cx="1030" cy="150" r="78" stroke-width="2" stroke-dasharray="9 13">
+      <animateTransform attributeName="transform" type="rotate" from="0 1030 150" to="360 1030 150" dur="24s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1030" cy="150" r="112" stroke-width="1.5" stroke-dasharray="3 16">
+      <animateTransform attributeName="transform" type="rotate" from="360 1030 150" to="0 1030 150" dur="32s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <circle cx="1030" cy="38" r="5" fill="#55d6be" filter="url(#glow)">
+    <animate attributeName="opacity" values=".25;1;.25" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M0 270 C260 210 390 350 650 260 S1000 190 1200 240" fill="none" stroke="url(#accent)" stroke-width="3" opacity=".85" stroke-dasharray="18 12">
+    <animate attributeName="stroke-dashoffset" from="0" to="-120" dur="5s" repeatCount="indefinite"/>
+  </path>
   <text x="76" y="112" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="24" letter-spacing="5">HELLO, I'M</text>
   <text x="72" y="178" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="54" font-weight="700">PRAKASH VISHWAKARMA</text>
-  <rect x="76" y="205" width="560" height="4" rx="2" fill="url(#accent)"/>
+  <rect x="76" y="205" width="560" height="4" rx="2" fill="url(#accent)" filter="url(#glow)">
+    <animate attributeName="width" values="80;560;500;560" dur="5s" repeatCount="indefinite"/>
+  </rect>
   <text x="76" y="252" fill="#dce8ff" font-family="Arial,Helvetica,sans-serif" font-size="25">QA AUTOMATION  •  JAVA  •  SELENIUM  •  PLAYWRIGHT  •  API</text>
-  <text x="1080" y="290" text-anchor="end" fill="#9fb6d8" font-family="Arial,Helvetica,sans-serif" font-size="15">BUILDING QUALITY THROUGH TESTING</text>
+  <text x="1080" y="290" text-anchor="end" fill="#9fb6d8" font-family="Arial,Helvetica,sans-serif" font-size="15">BUILDING QUALITY THROUGH TESTING
+    <animate attributeName="opacity" values=".55;1;.55" dur="2.4s" repeatCount="indefinite"/>
+  </text>
 </svg>
