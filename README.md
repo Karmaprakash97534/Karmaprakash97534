@@ -5,7 +5,7 @@
   <p>
     <a href="https://karmaprakash97534.github.io/prakash-qa-portfolio/"><strong>🌐 LIVE PORTFOLIO</strong></a> ·
     <a href="https://www.linkedin.com/in/karma-prakash-a8b50b2a4/"><strong>LinkedIn</strong></a> ·
-    <a href="mailto:prakashkarmavishwakarma@gmail.com"><strong>Email</strong></a>
+    <a href="mailto:prakashkarmavishwakarma98@gmail.com"><strong>Email</strong></a>
   </p>
   <p>
     <img src="https://img.shields.io/badge/Focus-Software%20Quality-0f766e?style=for-the-badge" alt="Focus: Software Quality"/>
@@ -79,7 +79,7 @@ I have also worked on a Python-based AI test-case assistant that helps draft rev
 - **LinkedIn:** [Karma Prakash](https://www.linkedin.com/in/karma-prakash-a8b50b2a4/)
 - **Portfolio:** [Open live portfolio](https://karmaprakash97534.github.io/prakash-qa-portfolio/)
 - **GitHub:** [Karmaprakash97534](https://github.com/Karmaprakash97534)
-- **Email:** [Contact me](mailto:prakashkarmavishwakarma@gmail.com)
+- **Email:** [Contact me](mailto:prakashkarmavishwakarma98@gmail.com)
 
 <div align="center">
   <sub>Thanks for visiting my profile. I am open to entry-level QA Tester and QA Automation opportunities.</sub>
