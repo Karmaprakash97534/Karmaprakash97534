@@ -1,16 +1,18 @@
+<!-- PROFILE BRAND: Prakash Vishwakarma | QA • Full Stack • AI -->
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="Prakash Vishwakarma — QA Automation Portfolio" width="100%" />
+  <img src="assets/profile-banner.svg" alt="Prakash Vishwakarma — Quality Engineering, Full Stack Development and AI" width="100%" />
   <h1>Hi, I'm Prakash Vishwakarma 👋</h1>
-  <h3>QA Tester | Automation Testing | Java | Selenium | Playwright | API Testing</h3>
+  <h3>QA Automation Engineer • Java Full Stack Developer • AI Integration</h3>
+  <p><strong>Building reliable software. Automating quality. Creating useful products.</strong></p>
   <p>
-    <a href="https://karmaprakash97534.github.io/prakash-qa-portfolio/"><strong>🌐 LIVE PORTFOLIO</strong></a> ·
-    <a href="https://www.linkedin.com/in/karma-prakash-a8b50b2a4/"><strong>LinkedIn</strong></a> ·
-    <a href="mailto:prakashkarmavishwakarma98@gmail.com"><strong>Email</strong></a>
+    <a href="https://karmaprakash97534.github.io/prakash-qa-portfolio/"><strong>🌐 PORTFOLIO</strong></a> ·
+    <a href="https://www.linkedin.com/in/prakash-vishwakarma-b01a891a0/"><strong>LINKEDIN</strong></a> ·
+    <a href="mailto:prakashkarmavishwakarma98@gmail.com"><strong>EMAIL</strong></a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Focus-Software%20Quality-0f766e?style=for-the-badge" alt="Focus: Software Quality"/>
-    <img src="https://img.shields.io/badge/Role-Fresher%20%7C%20Entry%20Level-2563eb?style=for-the-badge" alt="Entry level QA"/>
-    <img src="https://img.shields.io/badge/Location-India-475569?style=for-the-badge" alt="India"/>
+    <img src="https://img.shields.io/badge/QUALITY-FIRST-172554?style=for-the-badge&labelColor=172554" alt="Quality first" />
+    <img src="https://img.shields.io/badge/JAVA-ORIENTED-f97316?style=for-the-badge&labelColor=172554" alt="Java oriented" />
+    <img src="https://img.shields.io/badge/BUILDING-KARVIO-f97316?style=for-the-badge&labelColor=172554" alt="Building KARVIO" />
   </p>
 </div>
 
@@ -18,69 +20,51 @@
 
 ## 👨‍💻 About Me
 
-I am a Computer Science graduate (B.Tech, 2021) building practical skills in software quality assurance and test automation. I enjoy understanding application workflows, designing test scenarios, finding defects, and improving product reliability through repeatable testing.
+I am a Computer Science graduate (B.Tech, 2021) focused on software testing, test automation and practical full-stack development. I enjoy understanding real application workflows, designing meaningful test scenarios, finding defects and building dependable user experiences.
 
-- Manual testing: functional, smoke, sanity, regression and retesting
-- UI automation practice: Java, Selenium WebDriver, TestNG and Playwright
-- API testing fundamentals: REST, HTTP methods, status codes and Postman
-- Test design: positive, negative, boundary and edge-case scenarios
-- Tools and fundamentals: Maven, Git, GitHub, SQL basics, Jira basics, SDLC/STLC
+- **Quality Engineering:** Manual testing, functional, smoke, sanity, regression, retesting and defect reporting.
+- **Automation:** Java, Selenium WebDriver, TestNG, Maven and Playwright.
+- **API & Data:** REST API testing, Postman, HTTP methods, status codes and SQL fundamentals.
+- **Development:** Java, Spring Boot fundamentals, JavaScript, React, Node.js, Express and MongoDB.
+- **Engineering practices:** SDLC, STLC, Agile fundamentals, Git/GitHub and maintainable project structure.
 
-## 🧰 Tech Stack
+## 🧰 Technology Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,python,selenium,playwright,react,angular,spring,maven,mysql,postman,git,github,vscode" alt="Technology skills" />
+  <img src="https://skillicons.dev/icons?i=java,spring,js,ts,react,angular,nodejs,express,mongodb,mysql,selenium,playwright,postman,maven,git,github,vscode" alt="Java, Spring, JavaScript, TypeScript, React, Angular, Node.js, Express, MongoDB, MySQL, Selenium, Playwright, Postman, Maven, Git and GitHub" />
 </p>
 
 ## 🚀 Featured Projects
 
 | Project | What it demonstrates | Links |
 |---|---|---|
-| **ShopSphere – QA Automation** | Selenium, Java, TestNG, Maven, Cucumber, REST Assured, CI test workflows and test evidence | [Repository](https://github.com/Karmaprakash97534/ShopSphere-Automation) |
-| **Playwright E-commerce Tests** | Browser-based end-to-end testing and UI regression practice | [Repository](https://github.com/Karmaprakash97534/playwright-ecommerce-project) |
-| **KARMA STORE** | Full-stack e-commerce application practice with React, Node.js, Express and MongoDB | [Repository](https://github.com/Karmaprakash97534/karma-store) · [Live demo](https://karma-store-rkr5.vercel.app/) |
-| **QA Portfolio Website** | A public portfolio for projects, testing skills and contact details | [Live website](https://karmaprakash97534.github.io/prakash-qa-portfolio/) · [Source](https://github.com/Karmaprakash97534/prakash-qa-portfolio) |
+| **KARVIO — E-commerce Marketplace** | React storefront, Node.js/Express API, MongoDB, Angular admin/seller portal, product discovery and stock-aware shopping workflows. | [Repository](https://github.com/Karmaprakash97534/karma-store) · [Live store](https://karma-store-rkr5.vercel.app/) |
+| **ShopSphere — QA Automation** | Java, Selenium, TestNG, Maven, API testing practice, CI workflows and test evidence. | [Repository](https://github.com/Karmaprakash97534/ShopSphere-Automation) · [Actions](https://github.com/Karmaprakash97534/ShopSphere-Automation/actions) |
+| **Playwright E-commerce Tests** | Browser-based end-to-end testing and UI regression practice. | [Repository](https://github.com/Karmaprakash97534/playwright-ecommerce-project) |
+| **QA Portfolio Website** | Projects, testing skills, learning journey and contact details. | [Live portfolio](https://karmaprakash97534.github.io/prakash-qa-portfolio/) · [Source](https://github.com/Karmaprakash97534/prakash-qa-portfolio) |
 
-## 🧪 ShopSphere Test Evidence
+## 🧪 Quality Engineering Approach
 
-The ShopSphere repository includes automated test workflows and report evidence. Check the latest workflow status and artifacts directly on GitHub.
+I practice testing from the user's perspective: understand requirements, identify risks, cover positive and negative scenarios, validate API and UI behavior, report reproducible defects and retest fixes. Automated checks are used to make repeatable regression faster; test results are reviewed rather than assumed.
 
-<p align="center">
-  <a href="https://github.com/Karmaprakash97534/ShopSphere-Automation/actions">
-    <img src="https://img.shields.io/badge/ShopSphere-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="ShopSphere GitHub Actions"/>
-  </a>
-  <a href="https://github.com/Karmaprakash97534/ShopSphere-Automation/tree/main/docs">
-    <img src="https://img.shields.io/badge/Test-Evidence-0f766e?style=for-the-badge" alt="Test evidence"/>
-  </a>
-</p>
+## 🤖 AI & Continuous Learning
 
-## 🤖 AI-Assisted QA Practice
-
-I have also worked on a Python-based AI test-case assistant that helps draft reviewable positive, negative, boundary and security test ideas from requirements. Generated test cases should be reviewed before execution.
-
-[Explore AI Test Assistant](https://github.com/Karmaprakash97534/ShopSphere-Automation/tree/main/tools/ai-test-assistant)
+I explore AI-assisted QA workflows for drafting test ideas from requirements, including positive, negative, boundary and security scenarios. Generated cases require human review before execution. I am continuing to strengthen Java, Spring Boot, API automation, Playwright and practical AI integration.
 
 ## 📈 GitHub Snapshot
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Karmaprakash97534&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Karmaprakash97534&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Karmaprakash97534&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Karmaprakash97534&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
 </div>
 
-## 📚 Currently Learning
+## 🤝 Let's Connect
 
-- Advanced Selenium and Playwright automation practices
-- API automation and negative testing
-- Java, SQL and test framework design
-- AI-assisted testing workflows
-
-## 🤝 Connect With Me
-
-- **LinkedIn:** [Karma Prakash](https://www.linkedin.com/in/karma-prakash-a8b50b2a4/)
-- **Portfolio:** [Open live portfolio](https://karmaprakash97534.github.io/prakash-qa-portfolio/)
-- **GitHub:** [Karmaprakash97534](https://github.com/Karmaprakash97534)
-- **Email:** [Contact me](mailto:prakashkarmavishwakarma98@gmail.com)
+- **Portfolio:** [karmaprakash97534.github.io/prakash-qa-portfolio](https://karmaprakash97534.github.io/prakash-qa-portfolio/)
+- **LinkedIn:** [Prakash Vishwakarma](https://www.linkedin.com/in/prakash-vishwakarma-b01a891a0/)
+- **GitHub:** [@Karmaprakash97534](https://github.com/Karmaprakash97534)
+- **Email:** [prakashkarmavishwakarma98@gmail.com](mailto:prakashkarmavishwakarma98@gmail.com)
 
 <div align="center">
-  <sub>Thanks for visiting my profile. I am open to entry-level QA Tester and QA Automation opportunities.</sub>
+  <sub>Thanks for visiting. Open to entry-level QA, QA Automation and Java development opportunities.</sub>
 </div>
