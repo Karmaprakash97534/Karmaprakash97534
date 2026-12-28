@@ -1,8 +1,8 @@
-<!-- PROFILE BRAND: Prakash Vishwakarma | Quality Engineering • Software Development • AI -->
+<!-- PROFILE BRAND: Prakash Vishwakarma | QA • Full Stack • AI -->
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="Prakash Vishwakarma — Quality Engineering, Software Development and AI" width="100%" />
+  <img src="assets/profile-banner.svg" alt="Prakash Vishwakarma — Quality Engineering, Full Stack Development and AI" width="100%" />
   <h1>Hi, I'm Prakash Vishwakarma 👋</h1>
-  <h3>QA Automation Engineer • Java Developer • Full-Stack & AI Enthusiast</h3>
+  <h3>QA Automation Engineer • Java Full Stack Developer • AI Integration</h3>
   <p><strong>Building reliable software. Automating quality. Creating useful products.</strong></p>
   <p>
     <a href="https://karmaprakash97534.github.io/prakash-qa-portfolio/"><strong>🌐 PORTFOLIO</strong></a> ·
@@ -12,7 +12,7 @@
   <p>
     <img src="https://img.shields.io/badge/QUALITY-FIRST-172554?style=for-the-badge&labelColor=172554" alt="Quality first" />
     <img src="https://img.shields.io/badge/JAVA-ORIENTED-f97316?style=for-the-badge&labelColor=172554" alt="Java oriented" />
-    <img src="https://img.shields.io/badge/ALWAYS-LEARNING-0f766e?style=for-the-badge&labelColor=172554" alt="Always learning" />
+    <img src="https://img.shields.io/badge/BUILDING-KARVIO-f97316?style=for-the-badge&labelColor=172554" alt="Building KARVIO" />
   </p>
 </div>
 
@@ -20,57 +20,36 @@
 
 ## 👨‍💻 About Me
 
-I am a Computer Science graduate (B.Tech, 2021), focused on software quality assurance, test automation and practical application development. I enjoy understanding real product workflows, translating requirements into test scenarios, identifying defects and building dependable user experiences.
+I am a Computer Science graduate (B.Tech, 2021) focused on software testing, test automation and practical full-stack development. I enjoy understanding real application workflows, designing meaningful test scenarios, finding defects and building dependable user experiences.
 
 - **Quality Engineering:** Manual testing, functional, smoke, sanity, regression, retesting and defect reporting.
-- **Test Automation:** Java, Selenium WebDriver, TestNG, Maven, Page Object Model and Playwright.
-- **API & Data:** Postman, REST API concepts, HTTP methods, status-code validation and SQL fundamentals.
+- **Automation:** Java, Selenium WebDriver, TestNG, Maven and Playwright.
+- **API & Data:** REST API testing, Postman, HTTP methods, status codes and SQL fundamentals.
 - **Development:** Java, Spring Boot fundamentals, JavaScript, React, Node.js, Express and MongoDB.
-- **Engineering Practices:** SDLC, STLC, Agile fundamentals, Git/GitHub and maintainable project structure.
-
-I use hands-on projects to strengthen my skills and document what I build. I value clear test coverage, reproducible bug reports, readable code and continuous improvement.
+- **Engineering practices:** SDLC, STLC, Agile fundamentals, Git/GitHub and maintainable project structure.
 
 ## 🧰 Technology Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,js,ts,react,angular,nodejs,express,mongodb,mysql,selenium,playwright,postman,maven,git,github,vscode,eclipse" alt="Java, Spring, JavaScript, TypeScript, React, Angular, Node.js, Express, MongoDB, MySQL, Selenium, Playwright, Postman, Maven, Git, GitHub, VS Code and Eclipse" />
+  <img src="https://skillicons.dev/icons?i=java,spring,js,ts,react,angular,nodejs,express,mongodb,mysql,selenium,playwright,postman,maven,git,github,vscode" alt="Java, Spring, JavaScript, TypeScript, React, Angular, Node.js, Express, MongoDB, MySQL, Selenium, Playwright, Postman, Maven, Git and GitHub" />
 </p>
 
 ## 🚀 Featured Projects
 
 | Project | What it demonstrates | Links |
 |---|---|---|
-| **KARVIO — E-commerce Marketplace** | Full-stack product exploration with a React storefront, Node.js/Express API, MongoDB and admin/seller workflows. | [Repository](https://github.com/Karmaprakash97534/karma-store) · [Live store](https://karma-store-rkr5.vercel.app/) |
-| **ShopSphere — QA Automation** | Java, Selenium WebDriver, TestNG, Maven, Page Object Model and automated web test scenarios with test evidence. | [Repository](https://github.com/Karmaprakash97534/ShopSphere-Automation) · [Actions](https://github.com/Karmaprakash97534/ShopSphere-Automation/actions) |
+| **KARVIO — E-commerce Marketplace** | React storefront, Node.js/Express API, MongoDB, Angular admin/seller portal, product discovery and stock-aware shopping workflows. | [Repository](https://github.com/Karmaprakash97534/karma-store) · [Live store](https://karma-store-rkr5.vercel.app/) |
+| **ShopSphere — QA Automation** | Java, Selenium, TestNG, Maven, API testing practice, CI workflows and test evidence. | [Repository](https://github.com/Karmaprakash97534/ShopSphere-Automation) · [Actions](https://github.com/Karmaprakash97534/ShopSphere-Automation/actions) |
 | **Playwright E-commerce Tests** | Browser-based end-to-end testing and UI regression practice. | [Repository](https://github.com/Karmaprakash97534/playwright-ecommerce-project) |
-| **QA Portfolio Website** | A portfolio presenting QA projects, technical skills and contact details. | [Live portfolio](https://karmaprakash97534.github.io/prakash-qa-portfolio/) · [Source](https://github.com/Karmaprakash97534/prakash-qa-portfolio) |
-| **PRAKAH-ONE — Business Management App** | Full-stack application project with a Spring Boot backend and PostgreSQL integration. | [Repository](https://github.com/Karmaprakash97534/PRAKAH-ONE) |
+| **QA Portfolio Website** | Projects, testing skills, learning journey and contact details. | [Live portfolio](https://karmaprakash97534.github.io/prakash-qa-portfolio/) · [Source](https://github.com/Karmaprakash97534/prakash-qa-portfolio) |
 
 ## 🧪 Quality Engineering Approach
 
-I approach testing from the user's perspective:
-
-1. Understand requirements, user journeys and expected behavior.
-2. Identify risks and prepare positive, negative and boundary scenarios.
-3. Execute tests and capture clear, reproducible results.
-4. Report defects with steps, expected results and actual results.
-5. Retest fixes and perform relevant regression checks.
-
-My goal is to make testing useful to the team: focused on product risks, easy to understand and repeatable wherever automation makes sense.
+I practice testing from the user's perspective: understand requirements, identify risks, cover positive and negative scenarios, validate API and UI behavior, report reproducible defects and retest fixes. Automated checks help make repeatable regression faster; test results are reviewed rather than assumed.
 
 ## 🤖 AI & Continuous Learning
 
-I explore AI-assisted QA ideas, such as drafting test scenarios from requirements and considering positive, negative, boundary and security cases. AI-generated suggestions need human review before they become test cases or are executed.
-
-I am continuing to strengthen Java, Selenium, Playwright, API automation, SQL, Spring Boot and practical AI integration through project work.
-
-## 📌 Current Focus
-
-- Improving Java-based UI automation and framework design
-- Building confidence with Playwright end-to-end testing
-- Practising REST API testing and automation
-- Strengthening SQL and database validation
-- Developing and documenting practical software projects
+I explore AI-assisted QA workflows for drafting test ideas from requirements, including positive, negative, boundary and security scenarios. Generated cases require human review before execution. I am continuing to strengthen Java, Spring Boot, API automation, Playwright and practical AI integration.
 
 ## 📈 GitHub Snapshot
 
@@ -87,5 +66,5 @@ I am continuing to strengthen Java, Selenium, Playwright, API automation, SQL, S
 - **Email:** [prakashkarmavishwakarma98@gmail.com](mailto:prakashkarmavishwakarma98@gmail.com)
 
 <div align="center">
-  <sub>Thanks for visiting. Open to entry-level QA, QA Automation and junior Java/software development opportunities.</sub>
+  <sub>Thanks for visiting. Open to entry-level QA, QA Automation and Java development opportunities.</sub>
 </div>
