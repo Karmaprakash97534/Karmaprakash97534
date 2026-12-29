@@ -1,100 +1,83 @@
-<!-- PROFILE BRAND: Prakash Vishwakarma | QA • Full Stack • AI -->
+<!-- Profile README for Prakash Vishwakarma -->
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="Prakash Vishwakarma — Quality Engineering, Full Stack Development and AI" width="100%" />
+  <img src="assets/profile-banner.svg" alt="Prakash Vishwakarma — Software Development and Quality Engineering" width="100%" />
   <h1>Hi, I'm Prakash Vishwakarma 👋</h1>
-  <h3>QA Automation Engineer • Java & Full-Stack Developer • AI Product Builder</h3>
-  <p><strong>Building useful products. Testing with purpose. Learning by shipping.</strong></p>
+  <h3>Java & Full-Stack Developer | QA Automation | AI Integration</h3>
+  <p><strong>I build practical software, test user journeys, and keep learning by shipping projects.</strong></p>
   <p>
-    <a href="https://karmaprakash97534.github.io/prakash-qa-portfolio/"><strong>🌐 PORTFOLIO</strong></a> ·
-    <a href="https://www.linkedin.com/in/prakash-vishwakarma-b01a891a0/"><strong>LINKEDIN</strong></a> ·
-    <a href="mailto:prakashkarmavishwakarma98@gmail.com"><strong>EMAIL</strong></a>
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/QUALITY-FIRST-172554?style=for-the-badge&labelColor=172554" alt="Quality first" />
-    <img src="https://img.shields.io/badge/JAVA-ORIENTED-f97316?style=for-the-badge&labelColor=172554" alt="Java oriented" />
-    <img src="https://img.shields.io/badge/PRODUCT-BUILDER-0f766e?style=for-the-badge&labelColor=172554" alt="Product builder" />
+    <a href="https://karmaprakash97534.github.io/prakash-qa-portfolio/"><strong>🌐 Portfolio</strong></a> ·
+    <a href="https://www.linkedin.com/in/prakash-vishwakarma-b01a891a0/"><strong>LinkedIn</strong></a> ·
+    <a href="mailto:prakashkarmavishwakarma98@gmail.com"><strong>Email</strong></a>
   </p>
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I am a Computer Science graduate (B.Tech, 2021) interested in software quality, test automation and full-stack product development. I enjoy working across the software lifecycle—from understanding requirements and validating user journeys to building APIs, connecting databases and improving application workflows.
+I'm a Computer Science graduate (B.Tech, 2021) focused on entry-level opportunities in Java development, software testing, and QA automation. I enjoy understanding requirements, building application features, validating end-to-end workflows, and documenting issues clearly.
 
-- **Quality Engineering:** Manual testing, functional, smoke, sanity, regression, retesting and defect reporting.
-- **Test Automation:** Java, Selenium WebDriver, TestNG, Maven, Page Object Model and Playwright.
-- **API & Data:** REST APIs, Postman, REST Assured practice, HTTP methods, status codes and SQL fundamentals.
-- **Full-Stack Development:** Java, Spring Boot, JavaScript, TypeScript, React, Angular, Node.js, Express, MongoDB and PostgreSQL.
-- **Tools & Practices:** Git/GitHub, Maven, Vite, Docker fundamentals, GitHub Actions, SDLC, STLC and Agile fundamentals.
+- **Development:** Java, Spring Boot, JavaScript, TypeScript, React, Node.js, Express
+- **Testing:** Manual testing, Selenium WebDriver, Playwright, TestNG, API testing, Postman
+- **Data & Tools:** SQL, MongoDB, Git, GitHub, Maven
+- **Practices:** SDLC, STLC, Agile fundamentals, functional and regression testing, defect reporting
 
-## 🧰 Technology Stack
+## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,js,ts,react,angular,nodejs,express,mongodb,postgres,mysql,selenium,playwright,postman,maven,docker,git,github,vscode" alt="Java, Spring, JavaScript, TypeScript, React, Angular, Node.js, Express, MongoDB, PostgreSQL, MySQL, Selenium, Playwright, Postman, Maven, Docker, Git and GitHub" />
+  <img src="https://skillicons.dev/icons?i=java,spring,js,ts,react,nodejs,express,mongodb,mysql,postgres,selenium,playwright,postman,maven,git,github,docker" alt="Java, Spring Boot, JavaScript, TypeScript, React, Node.js, Express, MongoDB, MySQL, PostgreSQL, Selenium, Playwright, Postman, Maven, Git, GitHub and Docker" />
 </p>
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🧪 Quality Assurance & Test Automation
+### 🛍️ Product Development
 
-| Project | Project highlights | Links |
-|---|---|---|
-| **ShopSphere — QA Automation Framework** | Java, Selenium WebDriver, TestNG, Maven, POM, Cucumber BDD, REST Assured examples, Allure reporting and CI templates. | [Source code](https://github.com/Karmaprakash97534/ShopSphere-Automation) · [GitHub Actions](https://github.com/Karmaprakash97534/ShopSphere-Automation/actions) |
-| **Playwright E-commerce Tests** | End-to-end browser testing, login scenarios, cart and checkout flows, API example, Page Object Model and trace/report practice. | [Source code](https://github.com/Karmaprakash97534/playwright-ecommerce-project) |
-| **QA Portfolio Website** | Dedicated portfolio for QA projects, technical skills and contact information. | [Live portfolio](https://karmaprakash97534.github.io/prakash-qa-portfolio/) · [Source code](https://github.com/Karmaprakash97534/prakash-qa-portfolio) |
+| Project | What it demonstrates |
+|---|---|
+| **[KARVIO / Karma Store](https://github.com/Karmaprakash97534/karma-store)** | Full-stack e-commerce project using React, Node.js, Express and MongoDB. |
+| **[PRAKAH-ONE](https://github.com/Karmaprakash97534/PRAKAH-ONE)** | Business-management application exploring React, TypeScript and Spring Boot. |
+| **[PRakash AI Universe](https://github.com/Karmaprakash97534/PRakash-AI-Universe)** | AI-integrated developer workspace and productivity experiments. |
+| **[FabriTrack](https://github.com/Karmaprakash97534/FabriTrack)** | Fabrication workflow and business-management project. |
 
-### 💻 Full-Stack Applications & Products
+### 🧪 Quality Engineering & Automation
 
-| Project | Project highlights | Links |
-|---|---|---|
-| **KARVIO — E-commerce Marketplace** | React customer storefront, Express REST API, MongoDB, Angular admin/seller portal, catalogue, cart, COD order flow and seller workflows. | [Source code](https://github.com/Karmaprakash97534/karma-store) · [Live storefront](https://karma-store-rkr5.vercel.app/) |
-| **FabriTrack — Fabrication Management** | React frontend, Java Spring Boot backend, PostgreSQL, customer enquiries, customer portal, quotations, project tracking and admin workflows. | [Source code](https://github.com/Karmaprakash97534/FabriTrack) · [Live website](https://fabritrack-c0kv.onrender.com/) |
-| **PRAKAH-ONE — Business Management SaaS** | React + TypeScript frontend, Spring Boot REST API, PostgreSQL, JWT authentication, customer/product management, stock movements and sales invoice workflows. | [Source code](https://github.com/Karmaprakash97534/PRAKAH-ONE) |
-| **PRakash AI Universe** | React + TypeScript workspace with Java Spring Boot API, Ollama / OpenAI-compatible chat integration, QA helpers and developer productivity tools. | [Source code](https://github.com/Karmaprakash97534/PRakash-AI-Universe) |
+| Project | What it demonstrates |
+|---|---|
+| **[ShopSphere Automation](https://github.com/Karmaprakash97534/ShopSphere-Automation)** | Java, Selenium WebDriver, TestNG and Maven automation practice. |
+| **[Playwright E-commerce Project](https://github.com/Karmaprakash97534/playwright-ecommerce-project)** | Browser-based end-to-end testing for e-commerce user journeys. |
+| **[QA Portfolio](https://github.com/Karmaprakash97534/prakash-qa-portfolio)** | QA projects, skills and professional portfolio website. |
 
-### ☕ Java Learning & Internship Work
+## How I Approach Testing
 
-| Project | Project highlights | Links |
-|---|---|---|
-| **Java Internship Projects — CODSOFT** | Java practice projects demonstrating core programming, problem solving and console-based application development. | [Source code](https://github.com/Karmaprakash97534/Java-Internship-Projects-CODSOFT) |
-| **AICTE Oasis Infobyte Internship** | Internship task repository and hands-on project work. | [Source code](https://github.com/Karmaprakash97534/AICTE-Oasis-Infobyte-Internship-Program) |
-
-## 🧪 My Quality Engineering Approach
-
-1. Understand requirements, user roles and expected application behavior.
-2. Identify product risks and prepare positive, negative and boundary scenarios.
-3. Validate UI workflows, APIs and database behavior where applicable.
-4. Record defects with clear steps, expected results and actual results.
+1. Understand the requirement and expected behavior.
+2. Identify positive, negative and boundary scenarios.
+3. Validate UI workflows and APIs.
+4. Report defects with clear reproduction steps and evidence.
 5. Retest fixes and run relevant regression checks.
-6. Use automation for repeatable checks and review test evidence before reporting results.
+6. Automate repeatable scenarios and review test results.
 
-## 🤖 AI & Continuous Learning
+## Current Learning Focus
 
-I explore AI-assisted workflows for test idea generation, debugging support and developer productivity. AI-generated output is treated as a suggestion and reviewed before use. I am continuing to improve Java, Spring Boot, UI/API automation, SQL, deployment practices and practical AI integration through project work.
+- Building maintainable Java + Selenium automation frameworks
+- Improving Playwright and API testing skills
+- Developing Spring Boot services and REST APIs
+- Strengthening SQL, Git workflows and CI/CD fundamentals
+- Applying AI tools thoughtfully to development and testing
 
-## 📌 Current Focus
-
-- Strengthening Java-based QA automation and framework design
-- Improving Playwright end-to-end and API testing
-- Building and validating real full-stack applications
-- Learning secure authentication, PostgreSQL and deployment workflows
-- Writing clearer documentation and maintaining reliable project demos
-
-## 📈 GitHub Snapshot
+## GitHub Activity
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Karmaprakash97534&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Karmaprakash97534&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
 </div>
 
-## 🤝 Let's Connect
+## Connect
 
-- **Portfolio:** [karmaprakash97534.github.io/prakash-qa-portfolio](https://karmaprakash97534.github.io/prakash-qa-portfolio/)
-- **LinkedIn:** [Prakash Vishwakarma](https://www.linkedin.com/in/prakash-vishwakarma-b01a891a0/)
-- **GitHub:** [@Karmaprakash97534](https://github.com/Karmaprakash97534)
-- **Email:** [prakashkarmavishwakarma98@gmail.com](mailto:prakashkarmavishwakarma98@gmail.com)
+- **Portfolio:** https://karmaprakash97534.github.io/prakash-qa-portfolio/
+- **LinkedIn:** https://www.linkedin.com/in/prakash-vishwakarma-b01a891a0/
+- **GitHub:** https://github.com/Karmaprakash97534
+- **Email:** prakashkarmavishwakarma98@gmail.com
 
 <div align="center">
-  <sub>Thanks for visiting. Open to entry-level QA, QA Automation and junior Java/software development opportunities.</sub>
+  <sub>Open to entry-level opportunities in QA, test automation and Java/software development.</sub>
 </div>
